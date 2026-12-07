@@ -18,7 +18,21 @@ The skill is installed in `.agents/skills/diagram-design` and `.claude/skills/di
 | [`kafka-events.html`](kafka-events.html) | Kafka event-driven architecture | Order and Payment services publishing to `orders` and `payments` topics (3 partitions each), consumed by Inventory, Analytics and Notifications consumer groups. |
 | [`rag-pipeline.html`](rag-pipeline.html) | RAG pipeline | Offline indexing (documents, ingest and chunk, embeddings, vector store) and online query (retriever, top-k search, LLM, cited answer). |
 
-Open any `.html` file in a browser to view it. Each is self-contained, with no build step.
+### Previews
+
+**CI/CD pipeline**
+
+![CI/CD pipeline](cicd-pipeline.png)
+
+**Kafka event-driven architecture**
+
+![Kafka event-driven architecture](kafka-events.png)
+
+**RAG pipeline**
+
+![RAG pipeline](rag-pipeline.png)
+
+Each diagram is also available as `.svg` and `.png` next to its `.html` source. Open any `.html` file in a browser to view it. Each is self-contained, with no build step.
 
 ## How you can use this
 
